@@ -1,0 +1,48 @@
+@font-face {
+    font-family: "HY font";
+    src: url("./fonts/hy엽서m-yoond1004.ttf")  format("truetype");
+    font-weight: 500;
+    font-style: normal; 
+    font-display: block;
+}
+
+body {
+    font-family: "HY font";
+    margin: 0;
+    padding: 5px;
+}
+
+img {
+    width: 30px;
+    height: auto;
+    /*transition: transform 0.2s ease;*//*부드럽게 하는 역할인데 없어도 괜찮은 것 같음 */
+    transform-origin: center center;/*가운데 기준으로 크기 조절*/
+}
+
+/* 이미지와 텍스트를 묶는 영역 */
+.image-box {
+    font-family: "HY font";
+    position: relative;
+    display: inline-block;
+}
+
+/*이미지 위에 텍스트 배치*/
+.hover-text/*마우스 올리면 텍스트 보이는 기능*/ {
+    position: absolute;/*위치 조정을 위해서 써야댐*/
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);/*텍스트 위치 조정*/
+
+    opacity: 0;
+    pointer-events: none;
+
+    color: black;
+    font-size: 9px;
+    white-space: nowrap;/*줄바꿈 안하게*/
+}
+
+/*텍스트표시*/
+.image-box:hover .hover-text {
+    opacity: 1;
+}
+
